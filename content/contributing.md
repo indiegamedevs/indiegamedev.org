@@ -1,103 +1,128 @@
 ---
 title: Contribution Guide
-summary: How to contribute games, tools, articles, tutorials, videos, news, studios, and developer profiles to indiegamedev.org.
+summary: How indie game developers and studios can contribute projects, tools, and knowledge to indiegamedev.org.
 type: blog
 ---
 
-indiegamedev.org is built from plain Markdown files. Most contributions are new pages under `content/`, small updates to existing entries, or image assets added under `static/images/`.
+## Purpose
 
-The goal is to make each entry useful to indie game developers: clear title, short description, relevant links, accurate studio or developer attribution, and an image when one helps identify the project.
+indiegamedev.org is a community-maintained archive for independent game developers. It exists to document who is making games, what they are building, and what other developers can learn from their work.
 
-This site is meant to grow as a community reference, not a launch calendar or promotional directory. Studios should add games, tools, and resources that other developers can learn from, study, use, or build on. Open source projects are a strong fit because they can act as practical references for other indie developers.
+This is not a general link directory, advertising service, release calendar, or backlink exchange. A contribution should add useful context and connect the submitted work to the people responsible for it.
 
-## Who Can Contribute?
+## Identity and Accountability
 
-indiegamedev.org is a community-driven resource focused on independent game development.
+Contributors must have a developer profile and be connected to a studio profile before adding games, tools, articles, tutorials, videos, or news.
 
-We welcome contributions from individuals and teams actively involved in creating independent games, game engines, development tools, and related projects.
+This establishes clear ownership of each part of the site. Visitors should be able to understand who created the work, and maintainers should know who is responsible for the submitted content and can answer questions about it.
 
-You do not need to be a professional developer, own a registered studio, or have released a commercial game. Hobbyists, solo developers, students, and small teams are welcome.
+A developer profile does not require a legal name. An established public name or handle is acceptable, but the profile must represent a real person with a genuine connection to independent game development. It should provide enough context to distinguish that person from an anonymous promotional account.
 
-Contributions should have a clear connection to independent game development and ideally reflect practical experience, ongoing projects, or knowledge gained through development.
+Do not create profiles for other people or claim a connection to a studio without their permission.
 
-### Studio and Developer Profiles
+## How Content Is Connected
 
-Studio profiles are intended for individuals or teams creating games or game-development tools. Developer profiles should represent people directly involved in those activities.
+Content follows this ownership structure:
 
-General-purpose websites, fan communities, promotional directories, and unrelated documentation projects should not be submitted as game studios.
+1. A developer profile identifies the person contributing to the community.
+2. A studio profile identifies the solo developer or team responsible for the work and links to its developers.
+3. Games, tools, and other entries are filed under that studio and use the appropriate studio taxonomy in front matter.
 
-### Editorial Review
+Solo developers should still create a studio profile for their work. The studio may use the same public name as the developer or the name under which they publish projects.
 
-Submissions are reviewed for relevance, accuracy, and usefulness to the indie game development community.
+The site currently associates individual entries with studios. The studio page is where the developers behind that work should be identified.
 
-Maintainers may decline contributions that fall outside the project's focus, even when the submitted content is technically accurate or useful in another context.
-
-## What to Add
+## What Makes a Useful Contribution
 
 Good contributions include:
 
-- Open source games that can be used as references by other developers.
-- Tools, engines, plugins, libraries, and other projects that help people make games.
-- Articles, tutorials, videos, and news that are useful to indie game developers.
-- Studio and developer profiles connected to listed projects.
-- Corrections to dates, descriptions, images, tags, links, or attribution.
+- Developer and studio profiles that explain who is doing the work.
+- Games with meaningful descriptions and development context.
+- Open-source games that other developers can study or build.
+- Engines, plugins, libraries, and tools used to make games.
+- Technical articles, tutorials, development logs, and postmortems.
+- Videos or news with a clear connection to the contributing developer or studio.
+- Corrections and substantial improvements to existing entries.
 
-Avoid adding low-context listings. If a page only has a title and a link, it is usually worth adding a short explanation of why the project belongs here.
+Descriptions should explain what the project is, who made it, and why it is relevant to indie game developers. Firsthand experience, technical details, lessons learned, and honest development history are especially valuable.
 
-Upcoming commercial releases, teaser pages, and purely promotional listings are usually not a good fit. A game planned for release months from now may be important to the studio, but it does not necessarily help the community learn, compare approaches, or use the project as a reference.
+Work-in-progress projects are welcome when their pages provide real development context. A placeholder page, store link, press release, or marketing description by itself is not enough.
 
-Work-in-progress or placeholder entries can still be useful when they provide context for related development work. For example, a game page may explain what a studio is building so the surrounding tools, libraries, articles, or tutorials make sense. In that case, the entry should be honest about its status and focus on the development context rather than marketing copy.
+## Contributions We Do Not Accept
 
-When a game from a community contributor is released, it can also be submitted as a news entry. Relevant community releases may be featured on the homepage when they are useful to highlight for the broader indie game development community.
+Do not submit a pull request whose primary purpose is to add a backlink, advertise a product, improve search ranking, or place a project in another directory.
 
-## Content Locations
+The following submissions may be closed without being added:
 
-Studio and developer profiles live here:
+- Link-only entries or profiles with little original context.
+- Promotional copy that does not provide useful development information.
+- Unrelated products, services, websites, or general-purpose directories.
+- Bulk-generated or automated submissions without meaningful human involvement.
+- Generic summaries of public information presented without firsthand knowledge.
+- Profiles submitted without the knowledge or permission of the person or studio represented.
+- Submissions whose author cannot explain the work or respond to review feedback.
 
-- `content/studios/`
-- `content/devs/`
+Maintainers may decline technically correct or well-formatted submissions when they do not fit the purpose of the community.
 
-Project and resource entries should live inside a studio folder under the matching section:
+## Developer Profiles
 
-- `content/news/`
+Developer profiles live in `content/devs/`, with one Markdown file per developer. For example:
+
+```text
+content/devs/example-developer.md
+static/images/devs/example-developer.jpg
+```
+
+A developer profile should include:
+
+- A public name or established handle.
+- A profile picture or personal avatar.
+- A meaningful introduction and game-development background.
+- The developer's interests, experience, or current work.
+- A link to the studio profile they work through.
+- Relevant personal, portfolio, source repository, or social links.
+
+The profile should be written or approved by the person it represents.
+
+## Studio Profiles
+
+Studio profiles live in a folder containing an `_index.md` file. For example:
+
+```text
+content/studios/example-studio/_index.md
+static/images/studios/example-studio/banner.jpg
+```
+
+A studio profile should include:
+
+- A studio name and representative image.
+- A description of the studio and the kind of work it creates.
+- Links to the developer profiles of the people behind it.
+- Relevant official websites, repositories, or social links.
+
+A studio may represent a registered company, an informal team, or one solo developer. General-purpose websites, fan communities, promotional directories, and unrelated documentation projects are not studios.
+
+## Games, Tools, and Publications
+
+Entries live inside the contributing studio's folder under the matching section:
+
+- `content/games/`
+- `content/tools/`
 - `content/articles/`
 - `content/tutorials/`
 - `content/videos/`
-- `content/games/`
-- `content/tools/`
+- `content/news/`
 
-For example, a studio named `example-studio` would add game entries under `content/games/example-studio/`, tool entries under `content/tools/example-studio/`, and article entries under `content/articles/example-studio/`.
+For example, a studio named `example-studio` would place a game at:
 
-Images should use the same studio folder structure under `static/images/`. For example, game images for `example-studio` should live under `static/images/games/example-studio/`, and tool images should live under `static/images/tools/example-studio/`.
-
-Reference those images from front matter with the public `/images/` path:
-
-```yaml
-image: /images/games/example-studio/example-game.jpg
+```text
+content/games/example-studio/example-game.md
+static/images/games/example-studio/example-game.jpg
 ```
 
-## Adding an Entry
+A studio only needs folders for sections where it has real entries.
 
-1. Add or update the studio profile in `content/studios/`.
-2. Add or update any related developer profile in `content/devs/`.
-3. Pick the section that best fits the contribution.
-4. Create a folder for the studio inside that section if one does not exist yet.
-5. Create the Markdown entry inside that studio folder.
-6. Add front matter with a title, summary, date when relevant, tags, studio attribution, and links.
-7. Add a short description in the page body.
-8. Add an image if the project has a useful logo, screenshot, cover image, or icon.
-
-For example:
-
-- `content/studios/example-studio.md`
-- `content/devs/example-developer.md`
-- `content/games/example-studio/example-game.md`
-- `content/tools/example-studio/example-tool.md`
-- `content/articles/example-studio/example-article.md`
-- `static/images/games/example-studio/example-game.jpg`
-- `static/images/tools/example-studio/example-tool.jpg`
-
-A game entry can look like this:
+Every entry should include accurate front matter, an appropriate image, and a meaningful body. A game entry can look like this:
 
 ```yaml
 ---
@@ -110,11 +135,12 @@ game_tags:
   - puzzle
   - open-source
 image: /images/games/example-studio/example-game.jpg
+image_alt: Screenshot of Example Game
 external_url: https://example.com
 ---
 ```
 
-Use the matching taxonomy for the section:
+Use the matching taxonomy for each section:
 
 - Games use `game_studios` and `game_tags`.
 - Tools use `tool_studios` and `tool_tags`.
@@ -123,26 +149,26 @@ Use the matching taxonomy for the section:
 - Tutorials use `tutorial_studios` and `tutorial_tags`.
 - Videos use `video_studios` and `video_tags`.
 
-## Studios and Developers
+Images should follow the same section and studio structure under `static/images/`. Reference them in front matter using their public `/images/` path. Use images you own or have permission to distribute, optimize them for the web, and include useful alternative text.
 
-If a project is connected to a studio or developer that is not listed yet, add a profile for them first. Studio pages belong in `content/studios/`, and developer pages belong in `content/devs/`.
+## AI-Assisted Contributions
 
-After the studio exists, create matching studio folders under the sections where they are contributing content. A studio does not need every section folder. Only add the folders that contain real entries.
+AI tools may help with writing, translation, code, or formatting, but the contributor remains responsible for every part of the submission.
 
-Keep profiles factual and concise. Mention what they create or contribute to, then link to the relevant website, source repository, or project page.
+Contributors must personally review and understand what they submit, verify its accuracy, and be able to maintain it. AI assistance should help a developer communicate real knowledge or experience; it should not manufacture an identity, invent experience, or replace participation in the community.
 
-## How to Contribute with GitHub
+## Submission Process
 
-If you are new to Git, the simplest path is to use GitHub's web editor:
+Before adding a project or publication:
 
-1. Go to the indiegamedev.org repository on GitHub.
-2. Click **Fork** to create your own copy of the repository.
-3. Find the file you want to edit, or create a new file in the right `content/` folder.
-4. Use the pencil icon to edit the file in your fork.
-5. Commit the change in your fork with a short message, such as `Add example studio profile`.
-6. Open a pull request back to the main indiegamedev.org repository.
+1. Add or update your developer profile in `content/devs/`.
+2. Add or update your studio profile in `content/studios/` and identify its developers.
+3. Choose the section that best fits the contribution.
+4. Add the entry under the matching studio folder.
+5. Add its image under the matching path in `static/images/`.
+6. Check the front matter, description, attribution, and links.
 
-For larger changes, images, or several related entries, it is usually easier to work locally:
+If you are new to Git, you can fork the repository on GitHub, edit the appropriate files in your fork, and open a pull request. For larger changes, work locally:
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/indiegamedev.org.git
@@ -150,39 +176,30 @@ cd indiegamedev.org
 git checkout -b feature/add-example-studio
 ```
 
-Make your changes, then check what changed:
+After making your changes:
 
 ```bash
 git status
 git diff
-```
-
-Stage and commit the files:
-
-```bash
-git add content/studios/example-studio.md content/games/example-studio/example-game.md static/images/games/example-studio/example-game.jpg
-git commit -m "Add example studio and game"
-```
-
-Push your branch to GitHub:
-
-```bash
+git add content/devs/example-developer.md content/studios/example-studio/_index.md content/games/example-studio/example-game.md static/images/devs/example-developer.jpg static/images/studios/example-studio/banner.jpg static/images/games/example-studio/example-game.jpg
+git commit -m "Add example developer, studio, and game"
 git push origin feature/add-example-studio
 ```
 
-Then open a pull request from your branch on GitHub. The pull request should briefly explain what you added and why it is useful for indie game developers.
+Then open a pull request to the main repository.
 
 ## Pull Request Checklist
 
-Before opening a pull request:
+Before submitting a pull request:
 
-- Confirm links work.
-- Check names, dates, and attribution.
-- Use images that are allowed to be redistributed or are already part of the linked project.
-- Keep image files reasonably sized.
-- Run the site locally with Hugo if it is available.
+- Confirm that the developer, studio, and submitted work are connected clearly.
+- Explain what you added and your relationship to it.
+- Verify names, descriptions, attribution, images, and links.
+- Make sure the submission contains useful context rather than only promotional material.
+- Use only images and text you have permission to distribute.
+- Run the site locally with Hugo when available, or check the deploy preview.
+- Be prepared to answer questions and address review feedback.
 
-Then open a pull request on GitHub:
+Accepted contributors are encouraged to keep their profiles and projects accurate over time.
 
 <p><a class="igd-post-button igd-post-button--primary" href="https://github.com/indiegamedevs/indiegamedev.org" target="_blank" rel="noopener noreferrer">Contribute on GitHub</a></p>
-
